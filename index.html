@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pixa Pro Max</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>💙 Pixa Pro Max</header>
+
+<div class="container">
+
+  <!-- LOGIN -->
+  <div class="card">
+    <h3>🔐 تسجيل الدخول</h3>
+    <input id="user" placeholder="اسم المستخدم">
+    <button onclick="login()">دخول</button>
+  </div>
+
+  <!-- CREATE POST -->
+  <div class="card">
+    <h3>➕ منشور جديد</h3>
+    <input id="img" placeholder="رابط الصورة">
+    <input id="text" placeholder="وصف">
+    <button onclick="addPost()">نشر 💙</button>
+  </div>
+
+  <!-- PROFILE -->
+  <div id="profile" class="card"></div>
+
+  <!-- FEED -->
+  <div id="feed"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
