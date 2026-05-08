@@ -1,0 +1,80 @@
+body{
+  margin:0;
+  font-family: Arial;
+  background:#eaf4ff;
+}
+
+header{
+  background:#1e90ff;
+  color:white;
+  text-align:center;
+  padding:15px;
+  font-weight:bold;
+  font-size:18px;
+}
+
+.container{
+  max-width:600px;
+  margin:auto;
+  padding:10px;
+}
+
+.card{
+  background:white;
+  margin:10px 0;
+  padding:10px;
+  border-radius:12px;
+  box-shadow:0 4px 15px rgba(30,144,255,0.2);
+}
+
+input{
+  width:100%;
+  padding:10px;
+  margin:5px 0;
+  border:1px solid #ddd;
+  border-radius:8px;
+}
+
+button{
+  width:100%;
+  padding:10px;
+  border:none;
+  background:#1e90ff;
+  color:white;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+/* POSTS GRID */
+#feed{
+  column-count:2;
+  column-gap:10px;
+}
+
+.post{
+  background:white;
+  margin-bottom:10px;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 4px 10px rgba(30,144,255,0.15);
+  break-inside:avoid;
+}
+
+.post img{
+  width:100%;
+}
+
+.post-body{
+  padding:10px;
+}
+
+.actions button{
+  margin:3px;
+  padding:6px;
+  border:none;
+  border-radius:6px;
+  background:#1e90ff;
+  color:white;
+  cursor:pointer;
+  font-size:12px;
+}
